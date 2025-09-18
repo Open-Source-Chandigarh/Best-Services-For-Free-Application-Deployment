@@ -142,3 +142,13 @@ How to avail the aws free tier?
 * In this very last step, you will be asked to select an AWS plan. Select the Basic Support-Free one and click Complete Sign Up.
 * Congratulations! You just created your AWS account and availed the free tier. Now you can deploy and choose from the wide range of services that AWS offers.
 * For more information on how to create an aws instance and deploy a simple application visit the <a href="https://docs.aws.amazon.com/codedeploy/latest/userguide/tutorials-windows-launch-instance.html" target="_blank"> official documentation </a>
+
+## 7)StateMesh
+
+StateMesh is the world's first decentralized cloud infrastructure that replaces traditional data centers with a global network of crowd-sourced node operators, maintaining functionality, security, and resilience similar to AWS/GCP/Azure. StateMesh is up to 10x cheaper than traditional cloud providers, with no hidden fees or lock-in contracts. Pay only for what you use. Our dynamic price algorithm ensures that you always get the best price. You can run a workload for a few minutes and only pay for that actual usage. But smaller apps that are deployed also benefit of a free plan
+
+If you are looking for more architectural flexibility and distributing computing, while mentaining high-performance and low latency, you can try to deploy on StateMesh. In order to do so, click the button below.
+
+[![Deploy](https://console.cloud.statemesh.net/assets/layout/images/deployStateMesh_green.svg)](https://console.cloud.statemesh.net/deploy?appname={application-name}&repository={repository})
+
+For more information you can read the [official documentation](https://docs.statemesh.net/).
